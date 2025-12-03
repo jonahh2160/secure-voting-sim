@@ -4,11 +4,11 @@ import random
 
 class UserGui:
     def __init__(self, on_submit, on_create=None, on_simulate=None, on_double=None):
-        ctk.set_appearance_mode("System")
+        ctk.set_appearance_mode("Dark")
 
         self.root = ctk.CTk()
         self.root.title("Secure Voting Sim")
-        self.root.geometry("700x300")
+        self.root.geometry("700x600")
 
         self.submit_callback = on_submit
         # callback that takes a name and returns a Voter instance (or None)
